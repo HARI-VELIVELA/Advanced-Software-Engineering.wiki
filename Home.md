@@ -1,0 +1,4 @@
+Welcome to the CS5551_Hari_labassignments wiki!
+   Generally, persons may be patients or patient relating people are searching for hospitals for good treatment.they are associated with the hospitals.hospitals consists of receptionists,doctors,and billing department.
+coming to doctors they are divided into groups with respect to their specilizations.receptionists are ready to share the information to the patients.coming to hospital side it can divided into wards and they are named as per requirement.
+  Finally billing department is ready to produce charges for their hospital services.those objectives are interlinked to each other. 
