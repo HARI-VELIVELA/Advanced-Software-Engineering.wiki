@@ -12,8 +12,7 @@ https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignm
 
 the screen shots are
 
-https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment%203/Documentation/gmail%20login%20page.png![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment%203/Documentation/gmail%20login%20page.png)
-
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment%203/Documentation/gmail%20login%20page.png)
 
 
 
