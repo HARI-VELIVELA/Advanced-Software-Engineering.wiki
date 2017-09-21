@@ -1,3 +1,8 @@
 WELCOME TO THE LAB ASSIGNMENT4
+THIS IS THE BASIC DESIGN FOR LOGIN PAGE
 
+https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment4/documentation/Capture.JPG
+
+
+LOGIN PAGE WITH BASIC LAYOUT 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment4/documentation/hari%20l43.JPG)
