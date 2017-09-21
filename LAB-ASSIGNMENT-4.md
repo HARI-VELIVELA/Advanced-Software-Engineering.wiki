@@ -6,3 +6,8 @@ https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignm
 
 LOGIN PAGE WITH BASIC LAYOUT 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment4/documentation/hari%20l43.JPG)
+
+THIS IS BASIC REGISTER PAGE LAYOUT
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment4/documentation/hari43.JPG)
+
+
