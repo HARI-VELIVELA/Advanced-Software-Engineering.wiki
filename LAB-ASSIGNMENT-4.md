@@ -11,3 +11,8 @@ THIS IS BASIC REGISTER PAGE LAYOUT
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment4/documentation/hari43.JPG)
 
 
+THIS IS THE LOGINPAGE WITH THE GOOGLE SIGN-IN
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment4/documentation/hari%20l45.JPG)
+
+
