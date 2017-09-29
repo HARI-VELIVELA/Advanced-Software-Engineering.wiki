@@ -11,11 +11,15 @@ hello welcome to lab assignment 5
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment5/documentation/Capture21.JPG)
 
-3  image1 with clarifi api 
+3  image1-1 with clarifi api 
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment5/documentation/api%20l511.jpg)
 
 
-4 image2 with clarifi api
+4 image1-2 with clarifi api
 
-![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment5/documentation/apil512.jpg)
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment5/docutation/apil512.jpg)
+
+5 image 2-1 with clarifiapi
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment5/documentation/apil521.jpg)
