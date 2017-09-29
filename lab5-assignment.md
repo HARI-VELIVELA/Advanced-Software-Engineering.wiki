@@ -31,3 +31,8 @@ hello welcome to lab assignment 5
 7 image 3-1 with clarifi api
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment5/documentation/apil531.jpg)
+
+
+8 image 3-2 with the clarifi api
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment5/documentation/apil532.jpg)
