@@ -42,6 +42,13 @@ hello welcome to lab assignment 6
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/WEATHER%20RP%202.JPG)
 
+7.  coming to the test cases
+     a) person wants to login into the webpage successfully,that is hapee ned only when he/she enters the valid username and password.otherwise the status will failure. 
+     b) if the person wants to search for the unknown address he/she get success status when he/she search correct address and zip code.otherwise it leads to another address or display shows invalid address.
+     c) if a person wants to register for an activity he/she must complete all the blanks.then only the status will success.
+
+the screen shots for the test cases:
+
 
 
 
