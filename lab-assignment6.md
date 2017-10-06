@@ -13,6 +13,7 @@ hello welcome to lab assignment 6
 
 3.the about page contains information about the app. i.e appname,version,description about the app.those are
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/Capture106.JPG)
 
 
 
