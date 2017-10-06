@@ -30,6 +30,8 @@ hello welcome to lab assignment 6
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/Capture113.JPG)
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/capture111.JPG)
+
 
 
 
