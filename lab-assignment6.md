@@ -9,7 +9,9 @@ hello welcome to lab assignment 6
 
 2. the web page with the three options-home,about,settings
 
-![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/ABOUT%20PAGE.JPG)
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/ABOUT%20PAGE.JPG) 
+
+3.the about page contains information about the app. i.e appname,version,description about the app.those are
 
 
 
