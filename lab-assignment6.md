@@ -50,6 +50,8 @@ hello welcome to lab assignment 6
 the screen shots for the test cases:
 
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/TEST%20CASES.JPG)
+
 
 
 
