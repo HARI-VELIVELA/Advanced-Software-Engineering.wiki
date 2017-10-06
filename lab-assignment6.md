@@ -22,6 +22,7 @@ hello welcome to lab assignment 6
 
 4. fierst we find the weather in city of miami
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/Capture107.JPG)
 
 
 
