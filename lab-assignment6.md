@@ -6,4 +6,8 @@ hello welcome to lab assignment 6
  1.after running the commands in command prompt it leads to the web page named as ionic page
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/WELCOME%20PAGE.JPG)
+
+2. the web page with the three options-home,about,settings
+
+
  
