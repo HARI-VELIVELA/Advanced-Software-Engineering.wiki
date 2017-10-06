@@ -34,6 +34,8 @@ hello welcome to lab assignment 6
 
 5. weather report in boston city
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/BOSTON%20CITY%20ENTRY.JPG)
+
 
 
 
