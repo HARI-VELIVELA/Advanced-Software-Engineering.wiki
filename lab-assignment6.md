@@ -4,4 +4,6 @@ hello welcome to lab assignment 6
         In this assignment i created ionic application, it helps to know the weather conditions detailed.i collect the weather api from the website www.wunderground.com/api/docs.In this application we can know the weather conditions of a particular city by entering the city name and name of the state.
         with this application we can know the humidity percentage in weather group index and how far the present weather keeps or effect of the present atmosphere.here i created application with the help of visual studio and my application is named as "iweather". here by defaultly i took the MIAMI city in FLORIDA state.for documentational purpose i used boston and newyork.
  1.after running the commands in command prompt it leads to the web page named as ionic page
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment6/documentation/WELCOME%20PAGE.JPG)
  
