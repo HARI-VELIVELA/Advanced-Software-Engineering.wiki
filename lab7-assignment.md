@@ -30,6 +30,8 @@ A)here is the performance for the home html page
 
   home page statistics:
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/Screenshot%20(3).png)
+
 
 
 
