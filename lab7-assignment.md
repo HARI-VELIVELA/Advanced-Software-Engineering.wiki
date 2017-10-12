@@ -11,3 +11,9 @@ here i used the android studio to run my app in simulator.here are the some scre
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/L72.JPG)
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/L73.JPG)
+
+ secondly i used the YSLOW to determine the performance of the html files in the code
+A)here is the performance for the home html page
+   home page grade:
+
+
