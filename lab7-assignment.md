@@ -28,7 +28,7 @@ A)here is the performance for the home html page
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/Screenshot%20(2).png)
 
-  home page statistics:
+  home page components:
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/Screenshot%20(3).png)
  
