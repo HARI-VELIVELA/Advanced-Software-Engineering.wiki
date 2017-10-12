@@ -5,3 +5,5 @@ Extend your application created in Lab tutorial 6 with the following: oUse at le
  CLASS ID:44
 Here I used the plugin for the LAB ASSIGNMENT 6 that means for weather indicator 
 here i used the android studio to run my app in simulator.here are the some screen shots of android phone.
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/L71.JPG)
