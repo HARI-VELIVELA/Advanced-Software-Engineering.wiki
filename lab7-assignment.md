@@ -3,20 +3,29 @@ HELLO WELCOME TO LAB 7 ASSIGNMENT
 Extend your application created in Lab tutorial 6 with the following: oUse at least one cordova plugin related to your project oUse Yslow to analyse the performance of all your htmlsoDeploy your application to your android device
  NAME    :VELIVELA HARI NAGA RAJU
  CLASS ID:44
-Here I used the plugin for the LAB ASSIGNMENT 6 that means for weather indicator 
+Here I used the plugin for the LAB ASSIGNMENT 6 that means for weather indicator
+ 
 here i used the android studio to run my app in simulator.here are the some screen shots of android phone.
+
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/L71.JPG)
 
+
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/L72.JPG)
+
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/L73.JPG)
 
+
  secondly i used the YSLOW to determine the performance of the html files in the code
+
 A)here is the performance for the home html page
+
    home page grade:
+
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/Screenshot%20(1).png)
    home page statistics:
+
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/Screenshot%20(2).png)
 
 
