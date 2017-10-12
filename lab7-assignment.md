@@ -63,8 +63,7 @@ about page:
 
 about page grade:
 
-
-
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/Screenshot%20(9).png)
 
 
 about page statistics:
