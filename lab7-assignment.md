@@ -16,5 +16,7 @@ here i used the android studio to run my app in simulator.here are the some scre
 A)here is the performance for the home html page
    home page grade:
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/Screenshot%20(1).png)
+   home page statistics:
+
 
 
