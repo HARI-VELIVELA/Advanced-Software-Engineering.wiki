@@ -36,7 +36,7 @@ B)performance for the settings page
   
    settings page:
 
-
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment7/documentation/Screenshot%20(4).png)
 
 
  settings page grade:
