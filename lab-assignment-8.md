@@ -45,6 +45,8 @@ for New Zealand:
 To search the weather the homepage is like this:
 
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Screenshot%202017-10-20%2015.22.35.png)
+
 
 
 
