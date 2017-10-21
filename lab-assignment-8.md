@@ -16,5 +16,9 @@ ID  : 44
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Capture%201.JPG)
 
+3.by using the weather api we can get the details of  temperature, humidity etc 
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Capture%202.JPG)
+
 
 
