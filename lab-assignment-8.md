@@ -12,3 +12,7 @@ ID  : 44
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/lab8%201.png)
 
+2. using the second api we can find the geographical location of the country and it's some important details regarding the country such as name,capital etc..
+
+
+
