@@ -3,3 +3,7 @@ welcome to the lab assignment 8:
 NAME: VELIVELA HARI NAGA RAJU
 ID  : 44
  HERE OUR OBJECTIVE IS TO CREATE THE PRIVATE REST SERVICE THAT IS MASH UP OF AT LEAST TWO PUBLIC REST SERVICES USING NODE.JS EXPRESS FRAME WORK.
+ HERE I USED THE WEATHER API AND  REST COUNTRY API.
+
+1.With the help of weather api we can calculate the weather condition in any city.Here i showed the weather in KANSAS city.
+
