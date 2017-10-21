@@ -20,7 +20,7 @@ ID  : 44
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Capture%202.JPG)
 
-4. using the JSON objects to the above two services the new combined JSON code like this:
+4. using the JSON objects to the above two services the new combined JSON code like this:simply we call it as mashup
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Capture%203.JPG)
 
