@@ -38,6 +38,10 @@ for UK:
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Capture%206.JPG)
 
+for New Zealand:
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Capture%207.JPG)
+
 
 
 
