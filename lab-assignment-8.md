@@ -7,3 +7,5 @@ ID  : 44
 
 1.With the help of weather api we can calculate the weather condition in any city.Here i showed the weather in KANSAS city.
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/lab8%201.png)
+
