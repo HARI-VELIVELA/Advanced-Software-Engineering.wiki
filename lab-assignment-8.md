@@ -24,6 +24,14 @@ ID  : 44
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Capture%203.JPG)
 
+JSON data for some countries are shown:
+
+for Argentina
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment8/documentation/Capture%204.JPG)
+
+
+
 
 
 
