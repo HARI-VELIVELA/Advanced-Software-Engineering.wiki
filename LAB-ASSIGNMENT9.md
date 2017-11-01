@@ -12,3 +12,7 @@ in this assignment first i did getting the venues using four square api.
 2. searching for the hotels near the plaza and displaying the top three best hotels:
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L93.JPG)
+
+3. searching is done for chicken items in the kansas city and displaying the top three best venues for that:
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L94.JPG)
