@@ -9,4 +9,6 @@ in this assignment first i did getting the venues using four square api.
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L92.JPG)
 
-2. searching for the hotels in the kansas city and displaying the top three best hotels:
+2. searching for the hotels near the plaza and displaying the top three best hotels:
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L93.JPG)
