@@ -4,3 +4,7 @@ in this assignment first i did getting the venues using four square api.
   The home page for searching the venues is...
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L91.JPG)
+
+1. searching for the hospitals in the kansas city and displaying the top three best hospitals:
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L92.JPG)
