@@ -21,3 +21,7 @@ in this assignment first i did getting the venues using four square api.
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L95.JPG)
 
+5. here i inserted another hospital in to the mlab:
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L96.JPG)
+
