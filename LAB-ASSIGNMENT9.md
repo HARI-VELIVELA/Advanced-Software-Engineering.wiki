@@ -17,3 +17,7 @@ in this assignment first i did getting the venues using four square api.
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L94.JPG)
 
+4. adding of those hospital searches in MLab 
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L95.JPG)
+
