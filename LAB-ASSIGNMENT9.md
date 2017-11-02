@@ -26,3 +26,7 @@ in this assignment first i did getting the venues using four square api.
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L96.JPG)
 
 6. That inserted hospital was added into the MLAB![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L97.JPG)
+
+7. i want to delete the the venue of Saint Luke's Hospital in database
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L98.JPG)
