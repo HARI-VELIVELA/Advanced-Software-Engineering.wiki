@@ -21,7 +21,8 @@ in this assignment first i did getting the venues using four square api.
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L95.JPG)
 
-5. here i inserted another hospital in to the mlab named that The University Of Kansas Hospital.
+5. here i inserted another hospital named as The University Of Kansas Hospital.
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L96.JPG)
 
+6. That inserted hospital was added into the MLAB![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment9/documentation/L97.JPG)
