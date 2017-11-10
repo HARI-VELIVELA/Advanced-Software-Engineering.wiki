@@ -8,6 +8,4 @@ NAME: VELIVELA HARI NAGA RAJU
    The given task in this assignment is
   1.we have to design the create the rest application and deploy it on the android emulator. for this i did the application which shows the weather information.After deploy it on in the emulator it shows the weather information based on LATITUDE and the LONGITUDE
 
-![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/w1.JPG)
-
-![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/W2.jpg)
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/w1.JPG
