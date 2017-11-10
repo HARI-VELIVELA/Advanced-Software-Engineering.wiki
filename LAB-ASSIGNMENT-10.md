@@ -33,3 +33,5 @@ after that the heroku login was done
 
 the process goes like
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/h1.4.JPG)
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/h1.5.JPG)
