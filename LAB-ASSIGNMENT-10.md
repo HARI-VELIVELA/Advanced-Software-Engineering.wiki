@@ -16,4 +16,6 @@ NAME: VELIVELA HARI NAGA RAJU
   2. the second task is to deploy the mashup application into the heroku platform.
 for this i changed the command prompt whether the application is running in the local machine or not.
 
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/h1.1.JPG)
+
 
