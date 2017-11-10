@@ -26,3 +26,7 @@ for this i changed the command prompt whether the application is running in the 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/h1.2.JPG)
 
 ![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/h1.3.JPG)
+
+after that the heroku login was done
+
+![](https://github.com/Githubhari9966/CS5551_Hari_labassignments/blob/master/assignment10/documentation/h3.JPG)
