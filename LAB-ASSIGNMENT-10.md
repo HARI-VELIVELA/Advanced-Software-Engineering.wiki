@@ -1,1 +1,7 @@
-HELLO
+HELLO WELCOME TO THE LAB ASSIGNMENT 10 WIKI.
+   NAME: VELIVELA HARI NAGA RAJU
+   CLASS ID:44
+   
+
+   The given task in this assignment is
+  1.we have to design the create the rest application and deploy it on the android emulator. for this i did the application which shows the weather information.
